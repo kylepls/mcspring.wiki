@@ -185,3 +185,7 @@ void plotTpExecutor(Player sender, int x, int y) {
 Good job on making it this far. You've surely read a lot already so I'll make this last part short.
 
 Tab completion is automatically calculated for every command using the sub-command API. This is done by calling the command method with a dummy object that records the valid options for a command and then sending that to the player. That is why it is **SUPER IMPORTANT** that you **NEVER** put expensive command logic or anything other than `PluginCommand` calls inside the parsing methods.
+
+---
+
+Holy smokes, you read all of that? Well if you have not yet read enough head over [here](https://github.com/kylepls/mcspring/wiki/The-Sub-Commands-API) to learn how to create sub-commands with tab completions.
