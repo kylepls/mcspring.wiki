@@ -19,3 +19,7 @@ Next:
 4. Change the run environment to the `spigot` folder
 5. Add the following **VM flag** `-DIReallyKnowWhatIAmDoingISwear`
 6. To update the plugin on the server, just run a maven install and restart the server.
+
+---
+
+Now that you're all set up, head over [here](https://github.com/kylepls/mcspring/wiki/The-Commands-API) and read about how to define commands in mcspring.
