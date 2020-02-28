@@ -1,4 +1,4 @@
-I tried to make this as easy as possible. If you're using Intellij just do the following.
+I tried to make this as easy as possible. If you're using IntelliJ just do the following.
 
 1. Create a new project
 2. In the create dialog select `Maven -> create from archetype`
@@ -6,7 +6,7 @@ I tried to make this as easy as possible. If you're using Intellij just do the f
 4. Type in the following:
 
     1. group: `in.kyle.mcspring` 
-    2. artifact: `archetype` 
+    2. artifact: `mcspring-archetype` 
     3. version: `0.0.6` <- replace this with the latest version if I forget to update it like an idiot.
 
 Then a project will be created for you with a project-specific Spigot folder already set up for you.
