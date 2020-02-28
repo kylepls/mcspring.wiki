@@ -22,4 +22,4 @@ Next:
 
 ---
 
-Now that you're all set up, head over [here](https://github.com/kylepls/mcspring/wiki/The-Commands-API) and read about how to define commands in mcspring.
+Now that you're all set up, head over [here](https://github.com/kylepls/mcspring/wiki/The-Commands-API) and read about how to define commands in mcspring. Also, head over [here](https://github.com/kylepls/mcspring/wiki/The-plugin.yml-and-Extending-JavaPlugin) to read about what to do now that you don't have a main class or plugin.yml.
