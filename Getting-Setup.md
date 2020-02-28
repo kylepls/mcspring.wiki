@@ -1,0 +1,21 @@
+I tried to make this as easy as possible. If you're using Intellij just do the following.
+
+1. Create a new project
+2. In the create dialog select `Maven -> create from archetype`
+3. Click `Add archetype` on the right-hand side
+4. Type in the following:
+
+    1. group: `in.kyle.mcspring` 
+    2. artifact: `archetype` 
+    3. version: `0.0.6` <- replace this with the latest version if I forget to update it like an idiot.
+
+Then a project will be created for you with a project-specific Spigot folder already set up for you.
+
+Next:
+
+1. Run a Maven install to create the required files
+2. Create a new JAR run configuration
+3. Select the downloaded `spigot.jar` in the `spigot` folder as the target
+4. Change the run environment to the `spigot` folder
+5. Add the following **VM flag** `-DIReallyKnowWhatIAmDoingISwear`
+6. To update the plugin on the server, just run a maven install and restart the server.
