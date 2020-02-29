@@ -6,7 +6,7 @@ I tried to make this as easy as possible. If you're using IntelliJ just do the f
 4. Type in the following:
 
     1. group: `in.kyle.mcspring` 
-    2. artifact: `mcspring-archetype` 
+    2. artifact: `mcspring-starter` 
     3. version: `0.0.7` <-- Change this to the latest release over [here](https://github.com/kylepls/mcspring/releases) if I forget to update it.
 
 Then a project will be created for you with a project-specific Spigot folder already set up for you.
