@@ -18,7 +18,11 @@ Next:
 3. Select the downloaded `spigot.jar` in the `spigot` folder as the target
 4. Change the run environment to the `spigot` folder
 5. Add the following **VM flag** `-DIReallyKnowWhatIAmDoingISwear`
-6. To update the plugin on the server, just run a maven install and restart the server.
+6. Add the following **Program Argument** `--nogui`
+
+![](https://i.imgur.com/waoHVTz.png)
+
+7. To update the plugin on the server, just run a maven install and restart the server.
 
 ---
 
